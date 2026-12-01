@@ -23,8 +23,13 @@ change, and useful findings can remain incomplete.
 | [experiments](plugins/research-skills/skills/experiments/SKILL.md) | Manage the protocol, lineage, execution state, and evidence of a requested persistent experiment record. |
 | [pilot](plugins/research-skills/skills/pilot/SKILL.md) | Obtain new evidence under representative conditions within an authorized execution scope. |
 | [report](plugins/research-skills/skills/report/SKILL.md) | Present current findings and open questions faithfully in the requested format. |
+| [scientific-writing](plugins/research-skills/skills/scientific-writing/SKILL.md) | Draft and revise scientific arguments, prose, figures, and tables in research papers and reports. |
 | [notion-mirror](plugins/research-skills/skills/notion-mirror/SKILL.md) | Mirror a local experiment document under its configured trigger and existing authorization. |
 | [run-gpu](plugins/research-skills/skills/run-gpu/SKILL.md) | Run CUDA work through a stable repository approval prefix and a shared uv or Conda environment. |
+
+Use `report` to present the current state of an investigation. Use
+`scientific-writing` when the task calls for drafting or revising the
+argument, prose, or evidence displays of a scientific article or report.
 
 ## Install for a project
 
@@ -511,6 +516,9 @@ plugins/research-skills/
     │   ├── SKILL.md
     │   └── agents/openai.yaml
     ├── report/
+    │   ├── SKILL.md
+    │   └── agents/openai.yaml
+    ├── scientific-writing/
     │   ├── SKILL.md
     │   └── agents/openai.yaml
     ├── notion-mirror/

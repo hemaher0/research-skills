@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Writing"
+  short_description: "Write and revise scientific papers and reports"
+  default_prompt: "Use $scientific-writing to revise this research report so its experimental conclusions and figures support the central claim."
